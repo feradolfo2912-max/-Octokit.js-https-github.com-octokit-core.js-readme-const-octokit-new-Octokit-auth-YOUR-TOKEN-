@@ -1,0 +1,2 @@
+# -Octokit.js-https-github.com-octokit-core.js-readme-const-octokit-new-Octokit-auth-YOUR-TOKEN-
+// Octokit.js // https://github.com/octokit/core.js#readme const octokit = new Octokit({   auth: 'YOUR-TOKEN' })  await octokit.request('GET /repos/{owner}/{repo}/code-scanning/sarifs/{sarif_id}', {   owner: 'OWNER',   repo: 'REPO',   sarif_id: 'SARIF_ID',   headers: {     'X-GitHub-Api-Version': '2026-03-10'   } })
